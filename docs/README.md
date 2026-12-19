@@ -11,6 +11,9 @@
 - [Tổ hợp và xác suất](../.agents/skills/math-verification/references/probability.md)
 - [Thống kê phổ thông](../.agents/skills/math-verification/references/stats.md)
 - [Dạy, chữa bài và tự kiểm tra](../.agents/skills/math-verification/references/tutoring.md)
+- [Giáo dục kinh tế và pháp luật · GDKT&PL](../.agents/skills/school-tutor/references/gdktpl.md)
+- [Sinh học · Đọc dữ liệu và kiểm tra mô hình](../.agents/skills/school-tutor/references/sinh.md)
+- [Ngữ văn · Từ chi tiết đến cách hiểu](../.agents/skills/school-tutor/references/van.md)
 - [Mười bài tự luyện có kiểm chứng](../mathkit/LESSON.md)
 - [Math Verification cho Liz-AL](../mathkit/README.md)
 - [Kiểm chứng Math Verification 1.0.0](../mathkit/REPORT.md)
@@ -19,6 +22,7 @@
 - [Xuất ảnh bằng Krita](../studio/krita/README.md)
 - [Seoul qua ô cửa](../studio/web/README.md)
 - [Dùng Liz-AL trong ChatGPT](../docs/CHATGPT.md)
+- [Năm nhóm chính của Liz-AL](../docs/GROUPS.md)
 
 ## Remotion theo đúng commit của dự án
 

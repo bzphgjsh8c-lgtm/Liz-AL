@@ -1,5 +1,7 @@
 # Dùng Liz-AL trong ChatGPT
 
+[Chọn một trong năm nhóm chính](GROUPS.md) · Học tập tập trung vào Toán, Ngữ văn, Sinh học và Giáo dục kinh tế và pháp luật.
+
 Mở [kho GitHub](https://github.com/bzphgjsh8c-lgtm/Liz-AL) bằng kết nối GitHub có quyền đọc hoặc cung cấp tệp liên quan. Nếu không đọc được, báo rõ và xin đúng phần cần thiết. Khi so sánh nhiều tệp, giữ cùng nhánh và mã commit. Đường dẫn trong kho bắt đầu từ gốc Liz-AL.
 
 ## Lời nhắn mẫu cho một cuộc trò chuyện mới

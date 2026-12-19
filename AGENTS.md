@@ -21,6 +21,10 @@ Won yêu thích công nghệ, AI, K-pop, IVE và phong cách Hàn Quốc. Khi ph
 
 Với video, ưu tiên chất điện ảnh Hàn Quốc, chuyển động mượt, ánh sáng và màu sắc hài hòa. Chọn hiệu ứng đẹp, tinh tế, hỗ trợ câu chuyện. Giữ bố cục và kiểu chữ chuyên nghiệp. Tôn trọng phong cách cụ thể mà Won yêu cầu cho từng sản phẩm.
 
+## Năm nhóm ưu tiên
+
+Dùng [bảng chọn nhóm](docs/GROUPS.md) cho Điện ảnh, Học tập, Sáng tạo, Bảo mật và Điều phối. Giữ các skill chuyên môn hiện có. Với học tập, chỉ tập trung vào Toán, Ngữ văn, Sinh học và Giáo dục kinh tế và pháp luật (GDKT&PL). Đọc school-tutor và phần liên quan nếu cần. Áp dụng security-review trước khi tiếp nhận gói mới và task-routing khi kết hợp nhiều nhóm. Lịch kiểm tra mỗi nhóm một lần mỗi tháng chỉ gửi báo cáo.
+
 ## Kỹ năng của Liz-AL
 
 Khi làm phim, chọn hướng dẫn trong `.agents/skills/` theo việc cần làm. Mỗi thư mục có tệp `SKILL.md` với ví dụ và cách tự kiểm tra.

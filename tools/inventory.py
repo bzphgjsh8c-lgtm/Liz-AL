@@ -44,7 +44,7 @@ for path in sorted(root.glob("*/SKILL.md")):
 skills.append(f"- [{name}]({upstream}/SKILL.md) — dựng và kiểm tra video React theo từng khung hình. Cài bằng npm run setup theo [khóa](../skills-lock.json).")
 save("skills/README.md", skills)
 docs = ["# Tài liệu chuyên môn", "", "## Tài liệu Liz-AL", ""]
-local = sorted(root.glob("math-verification/references/*.md")) + list(map(P, ["mathkit/LESSON.md","mathkit/README.md","mathkit/REPORT.md","REPORT.md","studio/README.md","studio/krita/README.md","studio/web/README.md","docs/CHATGPT.md"]))
+local = sorted(root.glob("*/references/*.md")) + list(map(P, ["mathkit/LESSON.md","mathkit/README.md","mathkit/REPORT.md","REPORT.md","studio/README.md","studio/krita/README.md","studio/web/README.md","docs/CHATGPT.md","docs/GROUPS.md"]))
 for path in local:
     docs.append(f"- [{path.read_text().splitlines()[0].lstrip('# ')}](../{path})")
 docs += ["", "## Remotion theo đúng commit của dự án", ""]

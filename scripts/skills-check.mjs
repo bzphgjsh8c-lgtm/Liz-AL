@@ -51,3 +51,11 @@ for (const ref of guides) {
   assert.equal((guide.match(/^\x60{3}/gm) || []).length % 2, 0, ref);
 }
 console.log('math-verification: metadata and', guides.size, 'guides OK');
+
+const groupSkills = ['school-tutor', 'security-review', 'task-routing'];
+for (const id of groupSkills) {
+  const content = readFileSync(join('.agents', 'skills', id, 'SKILL.md'), 'utf8').replaceAll('\r\n', '\n');
+  assert.equal(content.split('\n')[1], 'name: ' + id);
+  assert.match(content, /^---\nname: [a-z-]+\ndescription: [^:\n]+\n---\n\n# .+/);
+}
+console.log(groupSkills.length, 'group skills: metadata OK');
