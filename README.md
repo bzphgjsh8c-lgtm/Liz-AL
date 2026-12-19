@@ -1,5 +1,7 @@
 # Liz-AL
 
+[ChatGPT bắt đầu ở đây](docs/CHATGPT.md) · [Kiểm kê](INVENTORY.md) · [Skill](skills/README.md) · [Mã công cụ](tools/README.md) · [Chuyên đề](docs/README.md) · [Kiểm thử](tests/README.md) · [Điều phối AI](AGENTS.md)
+
 Bộ công cụ dựng video, làm đồ họa 3D, mô phỏng toán học và tạo bài trình chiếu. Các ví dụ chạy trên máy cục bộ, không cần khóa API hay dịch vụ trả phí.
 
 ## Toán học · Math Verification

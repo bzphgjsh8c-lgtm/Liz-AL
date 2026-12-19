@@ -35,3 +35,10 @@ Khi làm phim, chọn hướng dẫn trong `.agents/skills/` theo việc cần l
 - Khi giải, dạy, luyện thi hoặc kiểm tra toán, dùng [.agents/skills/math-verification/SKILL.md](.agents/skills/math-verification/SKILL.md). Mở riêng chuyên đề cần thiết. Chọn cách phù hợp với lớp, năm, chương trình và bộ sách. Ưu tiên Kết nối tri thức khi phù hợp.
 - Kiểm tra miền gốc, trường hợp biên, đơn vị và đáp án. Tách chứng minh, kiểm tra số và mô phỏng. Báo rõ dữ kiện thiếu hoặc chưa xác minh. Không lưu thông tin nhận dạng học sinh.
 - Dùng môi trường riêng trong mathkit. Chạy kiểm thử sau thay đổi. Lịch cập nhật chỉ báo cáo, không được triển khai thư viện, skill hoặc chương trình mới khi Won chưa duyệt. Sao lưu trước khi áp dụng và giữ hồ sơ các năm cũ.
+
+## Phối hợp giữa các môi trường
+
+- Bắt đầu từ [mục lục](README.md) và [danh sách skill](skills/README.md). Chọn một skill chính, chỉ thêm skill khi có đầu việc cụ thể. Tra [danh mục](INVENTORY.md) theo tên trước khi mở tệp khóa dài.
+- Với bài giảng có hình, kiểm chứng toán trước, dùng Matplotlib cho hình tĩnh hoặc Manim cho chuyển động. Với AI và video, kiểm tra đầu ra Vision trước khi đưa vào Remotion rồi đối chiếu bằng FFprobe. Không suy đoán dữ liệu thiếu.
+- ChatGPT đọc [hướng dẫn dùng chung](docs/CHATGPT.md). Xác nhận quyền đọc, quyền thực thi và phiên bản tại nơi đang chạy. Phân biệt kết quả lịch sử với kết quả vừa kiểm tra.
+- Kiểm tra thay đổi và lịch sử trước khi đẩy. Không công bố thông tin cá nhân, bí mật, nội dung chưa rõ quyền sử dụng, bộ nhớ đệm hay môi trường ảo. Chỉ đẩy nhánh đã kiểm tra.
