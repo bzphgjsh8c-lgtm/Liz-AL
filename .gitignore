@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+out/
+media/
+__pycache__/
+*.pyc
+.cache/
+.env*
+.DS_Store
+.agents/skills/remotion-best-practices/

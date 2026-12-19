@@ -1,0 +1,39 @@
+{
+  "name": "liz-al",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "gsap": "3.15.1",
+    "jszip": "3.10.2",
+    "playwright": "1.66.1",
+    "pptxgenjs": "4.0.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "check": "node scripts/check-config.mjs && node scripts/skills-check.mjs && npm ls --depth=0",
+    "studio": "remotion studio src/index.jsx --no-open",
+    "still": "remotion still src/index.jsx Orbit out/cover.png --frame=30",
+    "video": "node scripts/check-config.mjs && remotion render src/index.jsx Orbit out/silent.mp4",
+    "render": "npm run video && node scripts/sound.mjs && npm run verify",
+    "verify": "node scripts/verify.mjs",
+    "browser": "node scripts/browser-test.mjs",
+    "blender": "XDG_CONFIG_HOME=$PWD/.cache blender -b -t 2 --factory-startup --python-exit-code 1 --python scripts/blender_scene.py",
+    "manim": "XDG_CACHE_HOME=$PWD/.cache .venv/bin/manim -qh --media_dir out/manim scripts/manim_scene.py Orbit && ffmpeg -v error -y -sseof -0.2 -i out/manim/videos/manim_scene/1080p60/Orbit.mp4 -frames:v 1 out/manim.png",
+    "slides": "node scripts/slides.mjs",
+    "assets": "npm run browser && npm run blender && npm run manim && npm run slides",
+    "test": "npm run check && npm run still && npm run assets",
+    "all": "npm test && npm run render"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "seconds": 8,
+  "title": "Liz-AL",
+  "chapters": ["Hình khối", "Chuyển động", "Âm thanh", "Giao thoa"],
+  "colors": ["#63ffdc", "#91acff", "#f392ee", "#ffa080"]
+}
