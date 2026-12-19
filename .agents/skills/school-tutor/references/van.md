@@ -1,5 +1,7 @@
 # Ngữ văn · Từ chi tiết đến cách hiểu
 
+Khi viết cho Won, để cảm xúc đến từ một hình ảnh, một chữ hay một khoảng lặng trong văn bản. Đọc thành tiếng để chỉnh nhịp câu. Giữ giọng riêng của người viết, tránh lời văn sáo rỗng và những chi tiết tự thêm.
+
 ## Đọc hiểu
 
 Khoanh động từ đề bài. Nhận diện cần câu trả lời trực tiếp và dấu hiệu. Phân tích cần chỉ ra tác động của chi tiết đến cách nhìn sự việc. Với thơ, xét nhịp, giọng và sự chuyển đổi hình ảnh. Với truyện, xác định người kể, điểm nhìn, điều nhân vật biết và điều người đọc suy ra.
@@ -12,7 +14,7 @@ Khoanh động từ đề bài. Nhận diện cần câu trả lời trực ti�
 
 **Gợi ý.** So hai khoảng thời gian trong “đã khuất” và “vẫn đứng”.
 
-**Một cách đọc.** Chuyến xe đã kết thúc trong tầm mắt nhưng cuộc tiễn đưa của bà còn kéo dài. Chữ “vẫn” giữ bà lại trong khung cảnh, khiến người đọc nhận ra sự lưu luyến qua dáng đứng. Hình ảnh bàn tay khum lại gợi một lời chưa kịp nói.
+**Một cách đọc.** Xe đã khuất rồi, mà bà vẫn đứng đó. Chỉ một chữ “vẫn” cũng đủ làm cho cuộc tiễn đưa dài thêm. Đọc đến bàn tay khum lại của bà, ta như nghe thấy cả tiếng gọi chưa kịp cất lên.
 
 **Tự sửa.** Câu “bà tiễn cháu đi du học” tự thêm quan hệ và đích đến. Chi tiết hai chiếc bát có thể gợi thói quen chờ người thân. Hãy nêu đó là cách hiểu và xem cả đoạn có củng cố cách hiểu ấy không.
 
