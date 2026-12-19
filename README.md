@@ -2,7 +2,26 @@
 
 Bộ công cụ dựng video, làm đồ họa 3D, mô phỏng toán học và tạo bài trình chiếu. Các ví dụ chạy trên máy cục bộ, không cần khóa API hay dịch vụ trả phí.
 
-## Xem ngay
+## Studio · Chuyến tàu cuối
+
+[Phim mẫu 10 giây](out/studio/last-train.mp4) · [Phân cảnh Việt–Hàn PDF](out/studio/print/shots.pdf) · [Word](out/studio/print/shots.docx) · [Hướng dẫn Studio](studio/README.md) · [Kết quả thử 26 công cụ bổ sung](REPORT.md#studio)
+
+[![Chuyến tàu cuối · 막차](out/studio/title.jpg)](out/studio/last-train.mp4)
+
+Liz-AL gồm 9 công cụ gốc, 5 công cụ Vision và 26 công cụ Studio. Mỗi phần có thể cài riêng. Lệnh `npm run setup` chỉ chuẩn bị bộ gốc. Để làm phim mẫu sau khi chuẩn bị các [gói hệ thống](studio/README.md), chạy `npm run studio:setup` rồi `npm run studio:film`. Khi cần đủ các nhóm AI, tiếng nói, đồ họa và web, dùng `npm run studio:setup -- full` rồi `npm run studio:test`.
+
+Khám phá [bảng phân cảnh tương tác](studio/web/README.md) hoặc xem ảnh [máy tính](out/studio/storyboard.png) và [điện thoại](out/studio/storyboard-mobile.png).
+
+### Tám hướng dẫn sáng tạo
+
+| Công đoạn | Kỹ năng |
+| --- | --- |
+| Ý tưởng và nhịp kể | [Biên kịch](.agents/skills/screenwriting/SKILL.md) · [Kể chuyện bằng hình ảnh](.agents/skills/visual-storytelling/SKILL.md) |
+| Dàn cảnh | [Quay phim phong cách Hàn](.agents/skills/korean-cinematography/SKILL.md) · [Chỉ đạo mỹ thuật](.agents/skills/art-direction/SKILL.md) |
+| Dựng hình | [Chuyển động](.agents/skills/motion-design/SKILL.md) · [Chỉnh màu](.agents/skills/color-grading/SKILL.md) |
+| Hoàn thiện | [Thiết kế âm thanh](.agents/skills/sound-design/SKILL.md) · [Kiểm soát chất lượng](.agents/skills/quality-control/SKILL.md) |
+
+## Sản phẩm gốc
 
 - [Phim chính](out/Liz-AL.mp4) dài 8 giây, gồm bốn phần với nhạc tổng hợp stereo. Mỗi phần kéo dài hai giây.
 - [Phim Manim](out/manim/videos/manim_scene/1080p60/Orbit.mp4) mô phỏng một điểm vẽ nút ba lá.

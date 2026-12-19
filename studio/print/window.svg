@@ -1,0 +1,55 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#10273c"/><stop offset=".42" stop-color="#387787"/>
+      <stop offset=".68" stop-color="#ffb488"/><stop offset="1" stop-color="#ad776e"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#40858a"/><stop offset="1" stop-color="#10273c"/>
+    </linearGradient>
+    <radialGradient id="lamp">
+      <stop stop-color="#fff4c0"/><stop offset=".1" stop-color="#ffd3a1"/>
+      <stop offset="1" stop-color="#ffa783" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="city" width="225" height="200" patternUnits="userSpaceOnUse">
+      <path fill="#154757" d="M0 200V119H28V90H44V67H58V90H70V147H95V132H110V99H136V113H155V131H170V72H206V85H218V134H225V200Z"/>
+      <path stroke="#ffc693" stroke-width="4" d="M32 99h7m5 0h7m9 28h6m-56 3h9m166-27h5m-9 12h8m-81 29h6m11-30h5m81 8h5"/>
+    </pattern>
+    <pattern id="rain" width="89" height="110" patternUnits="userSpaceOnUse">
+      <path stroke="#def9ff" opacity=".27" stroke-width="1.5" d="M17 6l-6 27m59 8-8 38M33 82l-5 21M48 25l-2 8"/>
+    </pattern>
+    <pattern id="tracks" width="160" height="75" patternUnits="userSpaceOnUse">
+      <path stroke="#0b2538" stroke-width="12" fill="none" d="M0 0V75L80 0l80 75V0"/>
+    </pattern>
+    <g id="coach">
+      <rect width="225" height="50" rx="8" fill="#92a8a1"/>
+      <path d="M0 36H225" stroke="#ec805d" stroke-width="8"/>
+      <path d="M10 20h46m10 0h14m16 0h40m8 0h14m11 0h44" stroke="#ffe1a5" stroke-width="17"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1500V560H0Z"/>
+  <path fill="#52727a" d="M0 230L112 245 200 192 309 241 365 235 510 310 778 297 930 238 990 245 1130 188 1500 301V405H0Z"/>
+  <path fill="#305869" d="M0 276L300 330 486 227 585 198 685 224 735 219 915 336 1300 245 1500 269V390H0Z"/>
+  <g fill="#193c50">
+    <path d="M576 206L583 96H590L595 206ZM584 98V20H588V98Z"/>
+    <path d="M566 101h40l-6 23h-28Z"/>
+    <path stroke="#ffd6ab" stroke-width="5" d="M567 107h38m-21-73h4m-4 15h4"/>
+    <circle cx="586" cy="21" r="23" fill="url(#lamp)"/>
+  </g>
+  <path fill="url(#city)" d="M0 255H1500V398H0Z"/>
+  <path fill="url(#water)" d="M0 370H1500V560H0Z"/>
+  <path stroke="#ecaf8e" opacity=".9" stroke-width="5" d="M0 387h302m-111 14h181m12-14h52m330 2h172m-89 12h78m352-14h305"/>
+  <g transform="translate(-66 316)">
+    <use xlink:href="#coach"/><use xlink:href="#coach" x="233"/><use xlink:href="#coach" x="466"/>
+    <use xlink:href="#coach" x="699"/><use xlink:href="#coach" x="932"/>
+    <rect x="1139" width="40" height="50" rx="9" fill="#fa966e"/>
+    <rect x="1155" y="8" width="24" height="24" fill="#123041"/>
+    <circle cx="1178" cy="37" r="90" fill="url(#lamp)"/>
+    <circle cx="1178" cy="37" r="6" fill="#fff"/>
+  </g>
+  <path fill="url(#tracks)" d="M0 375H1500V450H0Z"/>
+  <path stroke="#0b2538" stroke-width="21" d="M0 373H1500M0 450H1500"/>
+  <path stroke="#0b2538" stroke-width="68" d="M160 450V560M800 450V560M1440 450V560"/>
+  <path stroke="#ffb481" opacity=".44" stroke-width="5" d="M1010 470h135m-172 14h144m-96 11h107m-62 21h70m-42 21h30M298 486h60m-114 19h40"/>
+  <path fill="url(#rain)" d="M0 0H1500V560H0Z"/>
+</svg>

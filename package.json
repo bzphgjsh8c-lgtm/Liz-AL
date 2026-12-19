@@ -38,6 +38,10 @@
     "vision:setup": "bash vision/setup.sh",
     "vision:assets": "LIZ_BLENDER_DIR=vision npm run blender && bash vision/python.sh vision/analyze.py",
     "vision:verify": "bash vision/python.sh vision/verify.py",
-    "vision": "npm run vision:assets && remotion render src/Vision.jsx Vision out/vision/vision.mp4 --public-dir=out/vision/assets --concurrency=1 && npm run vision:verify"
+    "vision": "npm run vision:assets && remotion render src/Vision.jsx Vision out/vision/vision.mp4 --public-dir=out/vision/assets --concurrency=1 && npm run vision:verify",
+    "studio:setup": "bash studio/setup.sh",
+    "studio:film": "bash studio/run.sh film",
+    "studio:test": "bash studio/run.sh full",
+    "studio:verify": "bash studio/python.sh studio/verify_film.py"
   }
 }

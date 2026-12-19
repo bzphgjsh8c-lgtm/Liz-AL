@@ -1,0 +1,25 @@
+[project]
+name = "liz-al-studio"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["pytest"]
+
+[project.optional-dependencies]
+media = [
+    "moviepy", "scenedetect", "opencolorio", "cairosvg",
+    "librosa", "soundfile", "scipy", "pysubs2", "python-docx", "fastapi", "httpx",
+]
+geometry = ["open3d-cpu", "pyvista", "trimesh"]
+ai = ["torch==2.16.0+cpu", "transformers", "diffusers", "accelerate"]
+speech = ["torch==2.16.0+cpu", "openai-whisper", "piper-tts"]
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

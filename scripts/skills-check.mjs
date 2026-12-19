@@ -28,3 +28,14 @@ const refs = new Set([...skill.matchAll(/\(\.\/(remotion-[a-z-]+\/REFERENCE\.md)
 assert(refs.has('remotion-render/REFERENCE.md'));
 for (const ref of refs) assert(files.includes(ref), `Missing ${ref}`);
 console.log(`Remotion Agent Skills @ ${lock.commit.slice(0, 8)} OK (${files.length} files, ${refs.size} guides)`);
+
+const studioSkills = ['art-direction', 'color-grading', 'korean-cinematography', 'motion-design',
+  'quality-control', 'screenwriting', 'sound-design', 'visual-storytelling'];
+for (const id of studioSkills) {
+  const content = readFileSync(join('.agents', 'skills', id, 'SKILL.md'), 'utf8').replaceAll('\r\n', '\n');
+  assert.ok(content.startsWith('---\nname: ' + id + '\ndescription: '), id);
+  assert.match(content, /^description: .+\n---\n/m, id);
+  assert.match(content, /^# .+/m, id);
+  assert.equal((content.match(/^```/gm) || []).length % 2, 0, id);
+}
+console.log(studioSkills.length, 'local creative skills: metadata and Markdown OK');

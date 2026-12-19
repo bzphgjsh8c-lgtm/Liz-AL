@@ -1,0 +1,23 @@
+{
+  "name": "liz-al-storyboard",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build --webpack",
+    "start": "NEXT_TELEMETRY_DISABLED=1 next start --hostname 127.0.0.1",
+    "unit": "vitest run --maxWorkers=1",
+    "test": "npm run unit && npm run build && NEXT_TELEMETRY_DISABLED=1 node check.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "next": "16.5.3",
+    "postcss": "8.5.35",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "vitest": "5.1.2"
+  }
+}

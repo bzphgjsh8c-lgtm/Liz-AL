@@ -1,0 +1,7 @@
+@import "tailwindcss" source("./");
+@theme {
+  --font-sans: "Be Vietnam Pro", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --color-ink: #1a253f;
+  --color-paper: #f6f2e9;
+}

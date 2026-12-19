@@ -20,3 +20,12 @@
 Won yêu thích công nghệ, AI, K-pop, IVE và phong cách Hàn Quốc. Khi phù hợp với đề bài, chủ động khám phá cách ứng dụng AI vào lập trình, thiết kế, dựng video và sáng tạo nội dung.
 
 Với video, ưu tiên chất điện ảnh Hàn Quốc, chuyển động mượt, ánh sáng và màu sắc hài hòa. Chọn hiệu ứng đẹp, tinh tế, hỗ trợ câu chuyện. Giữ bố cục và kiểu chữ chuyên nghiệp. Tôn trọng phong cách cụ thể mà Won yêu cầu cho từng sản phẩm.
+
+## Kỹ năng của Liz-AL
+
+Khi làm phim, chọn hướng dẫn trong `.agents/skills/` theo việc cần làm. Mỗi thư mục có tệp `SKILL.md` với ví dụ và cách tự kiểm tra.
+
+- Lên ý tưởng, viết thoại, phân cảnh và chọn góc máy với `screenwriting`, `visual-storytelling`, `korean-cinematography` và `art-direction`.
+- Khi dựng và hoàn thiện, dùng `motion-design`, `color-grading`, `sound-design` và `quality-control`.
+- Điều chỉnh cách kể chuyện theo thể loại Won chọn, từ tình cảm, hài lãng mạn, chính kịch, thanh xuân và chữa lành đến trinh thám, hành động, kỳ ảo, cổ trang hay MV. Không áp một bảng màu hoặc nhịp dựng cho mọi phim.
+- Đọc `studio/README.md` khi dùng các công cụ bổ sung. Tận dụng môi trường đã cài, ưu tiên CPU, chỉ cài nhóm cần thiết. Hỏi Won trước khi tải mô hình AI lớn. Phân biệt rõ bài thử kỹ thuật với đánh giá chất lượng mô hình có trọng số.
