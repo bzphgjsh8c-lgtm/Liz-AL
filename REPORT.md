@@ -1,6 +1,6 @@
 # Báo cáo kiểm thử Liz-AL
 
-**9/9 công cụ đạt các bài thử.** Đã cài và kiểm tra trên Debian 13 x86-64 với 2 CPU, 8 GiB RAM, Node.js 24.22.3, npm 11.19.1, Python 3.12.14 và uv 0.13.9. Không dùng API trả phí.
+**9/9 công cụ gốc đạt các bài thử.** Xem thêm [kết quả Vision](#vision) cho năm công cụ bổ sung. Đã cài và kiểm tra trên Debian 13 x86-64 với 2 CPU, 8 GiB RAM, Node.js 24.22.3, npm 11.19.1, Python 3.12.14 và uv 0.13.9. Không dùng API trả phí.
 
 | Công cụ và nguồn | Phiên bản | Kiểm tra thực tế |
 | --- | --- | --- |
@@ -27,3 +27,21 @@ Khung hình dùng Remotion, Three.js, GSAP và phông cục bộ. Node.js tổng
 - Bản Blender Debian ở đây thiếu Open Image Denoise. Mẫu dùng bộ lọc song phương với dữ liệu pháp tuyến. Đã thử CPU, chưa xác nhận tăng tốc GPU phần cứng.
 - Máy thiếu tệp phát triển Cairo và Pango. Script Manim dùng tệp từ kho Debian đã xác minh trong thư mục riêng. Đã kiểm thử cảnh không dùng LaTeX.
 - Chỉ xác nhận tổ hợp phiên bản và hệ điều hành nêu trên. Các bước cài lại và lệnh sử dụng nằm trong [README](README.md).
+
+## Vision
+
+**5/5 công cụ bổ sung đạt bài thử trên CPU.** Đã chạy `npm run vision:setup` và `npm run vision` trên Debian 13 x86-64, Python 3.12.14. uv kiểm tra thành công 33 gói của Vision và 32 gói của Manim trong hai môi trường riêng.
+
+| Công cụ và nguồn | Phiên bản | Bài thử và kết quả |
+| --- | --- | --- |
+| [OpenCV Contrib](https://pypi.org/project/opencv-contrib-python/) | 5.1.0.95 | Tìm 24 điểm đặc trưng trên bản đồ biên, giải mã đủ 120 khung hình của video. |
+| [MediaPipe](https://pypi.org/project/mediapipe/) | 1.5.0 | Đọc PNG bằng Image, kiểm tra dữ liệu RGB trùng với Pillow và vẽ các điểm OpenCV cung cấp. |
+| [PyTorch CPU](https://download.pytorch.org/whl/cpu/torch/) | 2.16.0+cpu | Tính hai thành phần gradient bằng tích chập 3 × 3 trên ảnh Blender. |
+| [ONNX Runtime](https://pypi.org/project/onnxruntime/) | 1.32.0 | Chạy bộ lọc 371 byte tạo bằng ONNX 1.24.0. Sai số tuyệt đối lớn nhất so với PyTorch là 9,54 × 10⁻⁷, dưới giới hạn 10⁻⁵. |
+| [Pillow](https://pypi.org/project/pillow/) | 13.0.0 | Chuyển ảnh Blender thành RGB 960 × 540, ghi và đọc lại ảnh đánh dấu, khớp từng giá trị pixel. |
+
+[Video Vision](out/vision/vision.mp4) dùng cấu hình nhẹ, H.264, 960 × 540, 30 fps, 4 giây, không âm thanh. FFmpeg trích [khung 30](out/vision/preview.png). Sai số tuyệt đối trung bình của vùng ảnh so với nguồn tại khung 0, 60 và 119 lần lượt là 2,744, 3,847 và 2,763 trên thang 255, dưới ngưỡng 10.
+
+Đã chạy lại `npm test` và `npm run verify` trên bản sao có mã tích hợp để tránh ghi đè sản phẩm gốc. Remotion xuất ảnh, Blender và Manim render thành công, Playwright chạy cảnh Three.js và GSAP, PptxGenJS tạo đủ ba trang, bộ kỹ năng khớp tệp khóa. FFmpeg kiểm tra lại phim gốc có sẵn, đủ 480 khung hình khác nhau ở 1080p60.
+
+Giới hạn đã gặp là thiếu libGLESv2 khi MediaPipe mở ảnh. Đã khắc phục bằng libgles2 từ kho Debian đã kiểm tra chữ ký và SHA-256. Chỉ thử xử lý ảnh, vẽ điểm và suy luận bộ lọc cố định trên CPU. Chưa thử nhận diện khuôn mặt, tư thế, mô hình học sâu hay GPU. Không tải trọng số học sẵn.

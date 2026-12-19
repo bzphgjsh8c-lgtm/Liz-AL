@@ -34,6 +34,10 @@
     "slides": "node scripts/slides.mjs",
     "assets": "npm run browser && npm run blender && npm run manim && npm run slides",
     "test": "npm run check && npm run still && npm run assets",
-    "all": "npm test && npm run render"
+    "all": "npm test && npm run render",
+    "vision:setup": "bash vision/setup.sh",
+    "vision:assets": "LIZ_BLENDER_DIR=vision npm run blender && bash vision/python.sh vision/analyze.py",
+    "vision:verify": "bash vision/python.sh vision/verify.py",
+    "vision": "npm run vision:assets && remotion render src/Vision.jsx Vision out/vision/vision.mp4 --public-dir=out/vision/assets --concurrency=1 && npm run vision:verify"
   }
 }

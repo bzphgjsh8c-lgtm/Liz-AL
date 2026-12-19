@@ -2,11 +2,12 @@
 from math import cos, sin, tau
 from pathlib import Path
 
+import os
 import bpy
 from mathutils import Vector
 
 
-OUTPUT = Path(__file__).resolve().parents[1] / "out" / "blender.png"
+OUTPUT = Path(__file__).resolve().parents[1] / "out" / os.getenv("LIZ_BLENDER_DIR", "") / "blender.png"
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene

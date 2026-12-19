@@ -62,3 +62,27 @@ Nếu không có quyền quản trị trên Debian 13 amd64 nhưng đã có thư
 ## Giấy phép
 
 Không có API trả phí trong quy trình này. Trước khi dùng cho tổ chức, xem [điều kiện cấp phép Remotion](https://www.remotion.dev/docs/license) và giấy phép của các thư viện liên quan. Việc chạy cục bộ không thay đổi điều kiện cấp phép.
+
+## Xử lý ảnh với Vision
+
+[Xem video quét đường biên](out/vision/vision.mp4) · [Xem ảnh so sánh](out/vision/preview.png)
+
+Đây là phần mở rộng tùy chọn cho Linux x86-64, Python 3.12. Chạy từ thư mục gốc sau khi cài dự án bằng `npm run setup`. Nếu chỉ dùng Vision, cài Node, uv, Blender, Chromium, FFmpeg và FFprobe như trên rồi chạy `npm ci`. Không cần cài Manim riêng cho Vision.
+
+```bash
+npm run vision:setup
+npm run vision
+```
+
+Lệnh đầu dùng uv để khôi phục 33 gói trong `vision/.venv` từ [tệp khóa](vision/uv.lock). Môi trường này chiếm khoảng 1,5 GiB trên máy thử, chưa tính bộ nhớ đệm. PyTorch lấy từ kho CPU chính thức. Các gói còn lại dùng PyPI. MediaPipe đã yêu cầu OpenCV Contrib, tránh cài thêm gói khác cùng cung cấp `cv2`.
+
+MediaPipe cần thư viện hệ thống libGLESv2 ngay cả khi dùng CPU. Nếu thiếu, cài gói `libgles2` từ Debian. Trên Debian 13 amd64 có sẵn libGLdispatch, script có thể tự lấy gói đã xác minh vào `.cache/vision` bằng các công cụ kiểm tra chữ ký Debian nêu ở phần Manim. Các hệ khác cần chuẩn bị thư viện hệ thống tương ứng.
+
+Lệnh thứ hai tạo lại các tệp trong `out/vision/`. Sao lưu trước nếu đã chỉnh sửa sản phẩm mẫu. Các bước chính gồm
+
+1. Blender Cycles render nút ba lá. [analyze.py](vision/analyze.py) dùng Pillow chuẩn hóa ảnh RGB, MediaPipe đọc lại để kiểm tra dữ liệu.
+2. PyTorch tính đạo hàm Sobel theo hai trục. ONNX Runtime chạy cùng bộ lọc tạo tại chỗ trên CPU. Mã kiểm tra sẽ dừng nếu sai số tuyệt đối vượt 0,00001.
+3. OpenCV chọn tối đa 24 điểm đặc trưng. MediaPipe vẽ dấu theo tọa độ chuẩn hóa. Hai ảnh đầu vào Remotion nằm trong `out/vision/assets/`.
+4. [Remotion](src/Vision.jsx) tạo hiệu ứng quét qua lại trong 4 giây. FFprobe kiểm tra luồng, FFmpeg trích ảnh xem trước, OpenCV giải mã và đối chiếu khung hình.
+
+Dùng `npm run vision:assets` để tạo lại ảnh và bộ lọc, hoặc `npm run vision:verify` để kiểm tra MP4 với hai ảnh nguồn. Khi chỉnh sửa tích hợp, chạy thêm `npm test` và `npm run verify` cho phần gốc. Bài thử Vision không dùng mô hình huấn luyện sẵn, CUDA hay API trả phí. Các lệnh của dự án gốc vẫn hoạt động khi chưa cài Vision.
