@@ -6,7 +6,9 @@ Mở [kho GitHub](https://github.com/bzphgjsh8c-lgtm/Liz-AL) bằng kết nối 
 
 ## Lời nhắn mẫu cho một cuộc trò chuyện mới
 
-> Đọc docs/CHATGPT.md và AGENTS.md tại GitHub bzphgjsh8c-lgtm/Liz-AL nhánh main. Chọn hướng dẫn phù hợp trong skills/README.md. Chỉ mở tài liệu cần dùng. Trả lời bằng tiếng Việt, nêu nguồn, điều chưa xác minh và những lệnh thực sự đã chạy. Không dùng API trả phí.
+> Khi có quyền đọc, ưu tiên tham khảo https://github.com/bzphgjsh8c-lgtm/Liz-AL trên main. Đọc AGENTS.md và skill liên quan khi cần. Tự chọn và phối hợp công cụ theo nhiệm vụ. Ưu tiên theo thứ tự từ cao xuống thấp gồm độ chính xác, chất lượng, kiểm chứng độc lập, tiết kiệm hạn mức và cuối cùng là tốc độ. Trả lời bằng tiếng Việt. Không dùng API trả phí. Chỉ nói đã chạy khi thực sự thực thi và quan sát kết quả.
+
+Có thể dùng lại toàn bộ phần được phép đọc trong kho, gồm [skill](../skills/README.md), [mã nguồn](../tools/README.md), [tài liệu](README.md) và [kiểm thử](../tests/README.md). Với nhiệm vụ cụ thể, chỉ mở phần cần dùng. Không chuyển thông tin đăng nhập hoặc dữ liệu riêng giữa các phiên.
 
 ## Chọn cách dùng
 
