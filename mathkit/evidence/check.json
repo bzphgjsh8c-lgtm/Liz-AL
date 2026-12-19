@@ -1,0 +1,212 @@
+{
+  "id": "math-verification",
+  "utc": "2026-12-19T15:03:19.732426+00:00",
+  "version": "1.0.0",
+  "cost": "Không dùng API trả phí. Dùng CPU, mạng, đĩa cục bộ và hạn mức tác vụ hiện có.",
+  "policy": "Chỉ báo cáo. Không tự đổi mã, học liệu hoặc tệp khóa.",
+  "errors": [],
+  "skill": {
+    "newer": [],
+    "head": "7ffd97fb6fbf288222513c210351eaeb4ef1e6de",
+    "main": "7ffd97fb6fbf288222513c210351eaeb4ef1e6de",
+    "tags": {}
+  },
+  "sources": {
+    "moet": {
+      "url": "https://moet.gov.vn/",
+      "state": "unknown",
+      "reason": "curl: (22) The requested URL returned error: 503\nhttps://moet.gov.vn/"
+    },
+    "vbpl": {
+      "url": "https://vbpl.vn/bogiaoducdaotao/Pages/home.aspx",
+      "state": "unknown",
+      "reason": "curl: (22) The requested URL returned error: 403\nhttps://vbpl.vn/bogiaoducdaotao/Pages/home.aspx"
+    },
+    "programs": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ch%C6%B0%C6%A1ng%20tr%C3%ACnh%20gi%C3%A1o%20d%E1%BB%A5c%20ph%E1%BB%95%20th%C3%B4ng",
+      "state": "unchanged",
+      "sha256": "820d9f96be895d07c829f5e5bbf4c2e44fef61a84a417bb55c5ed38b5edfc0e3"
+    },
+    "exams": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=quy%20ch%E1%BA%BF%20thi%20t%E1%BB%91t%20nghi%E1%BB%87p%20THPT",
+      "state": "unchanged",
+      "sha256": "45af6be1f0273a3b409a5ad18ade9ce9bd750a92c3e9e11567ed71e787fc0f5b"
+    },
+    "assessment": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=%C4%91%C3%A1nh%20gi%C3%A1%20h%E1%BB%8Dc%20sinh",
+      "state": "unchanged",
+      "sha256": "a39315dc2b99da6d1724163e9d46490141ae90ebcebdf849512341245c323e88"
+    },
+    "tt17": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-so-17-2025-tt-bgddt-sua-doi-bo-sung-mot-so-noi-dung-trong-chuong-trinh-giao-duc-pho-thong-119250916145653739.htm",
+      "state": "unchanged",
+      "sha256": "c270284a67de28bdb8890810b52fd955f461fe741443278d6a7f0d1e4ef802f4"
+    },
+    "tt101": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-so-101-2026-tt-bgddt-sua-doi-bo-sung-chuong-trinh-giao-duc-pho-thong-119261207131312543.htm",
+      "state": "unchanged",
+      "sha256": "f787cbdaf8266880e841d0f67bf011fcb7fbe920a3993af6c238c7cb7c1190cb"
+    },
+    "tt24": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-24-2024-tt-bgddt-ban-hanh-quy-che-thi-tot-nghiep-thpt-119250109172801928.htm",
+      "state": "unchanged",
+      "sha256": "0e8a51c460a7cd9209fc98a58b20b27fc033856015f2270999008908c73d1a87"
+    },
+    "tt13": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-so-13-tt-bgddt-diem-moi-trong-quy-che-thi-tot-nghiep-thpt-2026-119260312103505939.htm",
+      "state": "unchanged",
+      "sha256": "da5d1e0e1a1dbbf136d999ff4b43c17caca33c7fcca7340e0e989fd86f1104fc"
+    },
+    "tt89": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-89-2026-tt-bgddt-sua-doi-bo-sung-quy-dinh-ve-danh-gia-hoc-sinh-cac-cap-hoc-119261020155918241.htm",
+      "state": "unchanged",
+      "sha256": "1def5b3fca46b4d8ad68c849e07e29039147ca6e7b62f2ea603004fdc4ee3b94"
+    },
+    "draft": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-du-thao-thong-tu-ban-hanh-quy-che-thi-tot-nghiep-trung-hoc-pho-thong-119261126231450861.htm",
+      "state": "unchanged",
+      "sha256": "34f38e976df815d1af5df83c31a9963d555127eb82dfa3fa67bbbd881a6ecec5"
+    },
+    "exam24": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/thi-tot-nghiep-thpt-2024-de-thi-mon-toan-119240627171214608.htm",
+      "state": "unchanged",
+      "sha256": "f4416faa9d8d53520c85282e028d8d74d8738fe68e8d549853130470363e436c"
+    },
+    "exam26": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/thi-tot-nghiep-thpt-2026-de-thi-mon-toan-vua-suc-co-tinh-phan-hoa-ro-ret-119260611164121523.htm",
+      "state": "unchanged",
+      "sha256": "6ddc6550785c561dfc7c40099adda6083f1e9754ceaf50089f85cd187be10965"
+    },
+    "answers26": {
+      "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/6/20/2-dap-an-toan-thitotnghiep2026-17819158422951697488013.pdf",
+      "state": "unchanged",
+      "sha256": "d5e282c3bcc785ff0ce23587ea4e26c346225a0b400e6d74ea0f1e948f764bb8"
+    },
+    "signed101": {
+      "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/12/7/101-2026-tt-bgddt-signed-c8cf-975fb-1796623416386298361797.pdf",
+      "state": "unchanged",
+      "sha256": "64481550218c087449c41be6ee40ca6ea6a06e48c5a7455795f23d929d5426fa"
+    }
+  },
+  "current": {
+    "colorama": "0.4.6",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "mpmath": "1.3.0",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pyparsing": "3.3.4",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "tzdata": "2026.6"
+  },
+  "library_changes": {},
+  "pypi": {
+    "colorama==0.4.6": {
+      "advisories": [],
+      "yanked": false
+    },
+    "contourpy==1.4.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "cycler==0.12.1": {
+      "advisories": [],
+      "yanked": false
+    },
+    "fonttools==4.69.1": {
+      "advisories": [],
+      "yanked": false
+    },
+    "iniconfig==2.3.1": {
+      "advisories": [],
+      "yanked": false
+    },
+    "kiwisolver==1.5.1": {
+      "advisories": [],
+      "yanked": false
+    },
+    "matplotlib==3.11.2": {
+      "advisories": [],
+      "yanked": false
+    },
+    "mpmath==1.3.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "numpy==2.5.5": {
+      "advisories": [],
+      "yanked": false
+    },
+    "packaging==26.4": {
+      "advisories": [],
+      "yanked": false
+    },
+    "pillow==13.0.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "pluggy==1.7.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "pygments==2.21.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "pyparsing==3.3.4": {
+      "advisories": [],
+      "yanked": false
+    },
+    "pytest==9.2.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "python-dateutil==4.0.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "scipy==1.18.1": {
+      "advisories": [],
+      "yanked": false
+    },
+    "sympy==1.14.0": {
+      "advisories": [],
+      "yanked": false
+    },
+    "tzdata==2026.6": {
+      "advisories": [],
+      "yanked": false
+    }
+  },
+  "tests": {
+    "added": [],
+    "missing": [],
+    "changes": {},
+    "times_s": [
+      7.263,
+      6.186
+    ],
+    "peak_mib": [
+      217.6,
+      217.6
+    ],
+    "exit": [
+      0,
+      0
+    ]
+  },
+  "risks": [
+    "moet: unknown. Đọc văn bản gốc, so ngày hiệu lực, không tự áp dụng.",
+    "vbpl: unknown. Đọc văn bản gốc, so ngày hiệu lực, không tự áp dụng."
+  ]
+}

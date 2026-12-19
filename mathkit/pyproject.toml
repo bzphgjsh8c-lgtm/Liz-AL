@@ -1,0 +1,23 @@
+[project]
+name = "liz-al-math-verification"
+version = "1.0.0"
+description = "Local checks for Vietnamese secondary and high school mathematics"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "sympy>=1.14,<2", "mpmath>=1.3,<2", "numpy>=2.4,<3",
+    "scipy>=1.17,<2", "matplotlib>=3.10,<4", "pillow>=11,<14",
+    "pytest>=9,<10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers -p no:cacheprovider"
+markers = [
+    "answer: worked mathematical answer compared with reference",
+    "reasoning: local invariants or steps of an argument",
+    "detection: rejection of invalid data or erroneous result",
+    "system: tooling, input handling and operations",
+]
+
+[tool.uv]
+prerelease = "disallow"

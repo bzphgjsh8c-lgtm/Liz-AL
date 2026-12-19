@@ -1,0 +1,77 @@
+[
+  {
+    "id": "moet",
+    "url": "https://moet.gov.vn/",
+    "sha256": null
+  },
+  {
+    "id": "vbpl",
+    "url": "https://vbpl.vn/bogiaoducdaotao/Pages/home.aspx",
+    "sha256": null
+  },
+  {
+    "id": "programs",
+    "url": "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ch%C6%B0%C6%A1ng%20tr%C3%ACnh%20gi%C3%A1o%20d%E1%BB%A5c%20ph%E1%BB%95%20th%C3%B4ng",
+    "sha256": "820d9f96be895d07c829f5e5bbf4c2e44fef61a84a417bb55c5ed38b5edfc0e3"
+  },
+  {
+    "id": "exams",
+    "url": "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=quy%20ch%E1%BA%BF%20thi%20t%E1%BB%91t%20nghi%E1%BB%87p%20THPT",
+    "sha256": "45af6be1f0273a3b409a5ad18ade9ce9bd750a92c3e9e11567ed71e787fc0f5b"
+  },
+  {
+    "id": "assessment",
+    "url": "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=%C4%91%C3%A1nh%20gi%C3%A1%20h%E1%BB%8Dc%20sinh",
+    "sha256": "a39315dc2b99da6d1724163e9d46490141ae90ebcebdf849512341245c323e88"
+  },
+  {
+    "id": "tt17",
+    "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-so-17-2025-tt-bgddt-sua-doi-bo-sung-mot-so-noi-dung-trong-chuong-trinh-giao-duc-pho-thong-119250916145653739.htm",
+    "sha256": "c270284a67de28bdb8890810b52fd955f461fe741443278d6a7f0d1e4ef802f4"
+  },
+  {
+    "id": "tt101",
+    "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-so-101-2026-tt-bgddt-sua-doi-bo-sung-chuong-trinh-giao-duc-pho-thong-119261207131312543.htm",
+    "sha256": "f787cbdaf8266880e841d0f67bf011fcb7fbe920a3993af6c238c7cb7c1190cb"
+  },
+  {
+    "id": "tt24",
+    "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-24-2024-tt-bgddt-ban-hanh-quy-che-thi-tot-nghiep-thpt-119250109172801928.htm",
+    "sha256": "0e8a51c460a7cd9209fc98a58b20b27fc033856015f2270999008908c73d1a87"
+  },
+  {
+    "id": "tt13",
+    "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-so-13-tt-bgddt-diem-moi-trong-quy-che-thi-tot-nghiep-thpt-2026-119260312103505939.htm",
+    "sha256": "da5d1e0e1a1dbbf136d999ff4b43c17caca33c7fcca7340e0e989fd86f1104fc"
+  },
+  {
+    "id": "tt89",
+    "url": "https://xaydungchinhsach.chinhphu.vn/thong-tu-89-2026-tt-bgddt-sua-doi-bo-sung-quy-dinh-ve-danh-gia-hoc-sinh-cac-cap-hoc-119261020155918241.htm",
+    "sha256": "1def5b3fca46b4d8ad68c849e07e29039147ca6e7b62f2ea603004fdc4ee3b94"
+  },
+  {
+    "id": "draft",
+    "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-du-thao-thong-tu-ban-hanh-quy-che-thi-tot-nghiep-trung-hoc-pho-thong-119261126231450861.htm",
+    "sha256": "34f38e976df815d1af5df83c31a9963d555127eb82dfa3fa67bbbd881a6ecec5"
+  },
+  {
+    "id": "exam24",
+    "url": "https://xaydungchinhsach.chinhphu.vn/thi-tot-nghiep-thpt-2024-de-thi-mon-toan-119240627171214608.htm",
+    "sha256": "f4416faa9d8d53520c85282e028d8d74d8738fe68e8d549853130470363e436c"
+  },
+  {
+    "id": "exam26",
+    "url": "https://xaydungchinhsach.chinhphu.vn/thi-tot-nghiep-thpt-2026-de-thi-mon-toan-vua-suc-co-tinh-phan-hoa-ro-ret-119260611164121523.htm",
+    "sha256": "6ddc6550785c561dfc7c40099adda6083f1e9754ceaf50089f85cd187be10965"
+  },
+  {
+    "id": "answers26",
+    "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/6/20/2-dap-an-toan-thitotnghiep2026-17819158422951697488013.pdf",
+    "sha256": "d5e282c3bcc785ff0ce23587ea4e26c346225a0b400e6d74ea0f1e948f764bb8"
+  },
+  {
+    "id": "signed101",
+    "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/12/7/101-2026-tt-bgddt-signed-c8cf-975fb-1796623416386298361797.pdf",
+    "sha256": "64481550218c087449c41be6ee40ca6ea6a06e48c5a7455795f23d929d5426fa"
+  }
+]

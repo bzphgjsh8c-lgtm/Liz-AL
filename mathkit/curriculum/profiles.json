@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-19",
+  "programs": {
+    "2006": {"base": "16/2006/QĐ-BGDĐT", "issued": "2006-05-05", "sources": ["tt24"]},
+    "2018": {"base": "32/2018/TT-BGDĐT", "issued": "2018-12-26", "sources": ["tt101", "signed101"]}
+  },
+  "documents": {
+    "20/2021/TT-BGDĐT": {"amends": "32/2018", "issued": "2021-07-01", "effective": null, "sources": ["tt101"]},
+    "13/2022/TT-BGDĐT": {"amends": "32/2018", "issued": "2022-08-03", "effective": null, "sources": ["tt101"]},
+    "17/2025/TT-BGDĐT": {"amends": "32/2018", "issued": "2025-09-12", "effective": null, "sources": ["tt17", "tt101"]},
+    "101/2026/TT-BGDĐT": {"amends": "32/2018", "issued": "2026-11-30", "effective": "2027-01-15", "scope": "Kế hoạch giáo dục cấp tiểu học", "sources": ["signed101"]},
+    "22/2021/TT-BGDĐT": {"issued": "2021-07-20", "effective": null, "scope": "Đánh giá THCS, THPT", "sources": ["tt89"]},
+    "89/2026/TT-BGDĐT": {"amends": "22/2021", "effective": null, "scope": "Hồ sơ đánh giá và học bạ số", "sources": ["tt89"]},
+    "24/2024/TT-BGDĐT": {"issued": "2024-12-24", "effective": "2025-02-08", "scope": "Quy chế thi tốt nghiệp THPT", "sources": ["tt24"]},
+    "13/2026/TT-BGDĐT": {"amends": "24/2024", "issued": "2026-03-09", "effective": "2026-04-24", "sources": ["tt13"], "original": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/3/12/tt13-bf6c3-1773285970525647038665.pdf"},
+    "proposal-2026-11": {"status": "draft", "effective": null, "sources": ["draft"]}
+  },
+  "exams": {
+    "2024/2006": {"minutes": 90, "choice": 50, "true_false": 0, "items_per_tf": 0, "short": 0, "sources": ["exam24"]},
+    "2025/2018": {"minutes": 90, "choice": 12, "true_false": 4, "items_per_tf": 4, "short": 6, "sources": ["tt24", "tt13", "answers26", "exam26"], "basis": "Đối chiếu thông báo giữ ổn định định dạng 2025–2026 và đáp án 2026"},
+    "2026/2018": {"minutes": 90, "choice": 12, "true_false": 4, "items_per_tf": 4, "short": 6, "sources": ["tt24", "tt13", "answers26", "exam26"]}
+  }
+}

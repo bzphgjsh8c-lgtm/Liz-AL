@@ -1,0 +1,1276 @@
+{
+  "exit": 0,
+  "utc": "2026-12-19T15:03:08.931089+00:00",
+  "seconds": 3.528,
+  "peak_mib": 195.6,
+  "python": "3.12.14",
+  "collected": 250,
+  "lock_sha256": "515b3dcd29b773f991b213c12eaf346e71e5e4846ac0cca25f77bc981c2fc25d",
+  "groups": {
+    "answer": {
+      "passed": 85
+    },
+    "reasoning": {
+      "passed": 34
+    },
+    "detection": {
+      "passed": 104
+    },
+    "system": {
+      "passed": 27
+    }
+  },
+  "collection_errors": [],
+  "cases": {
+    "tests/test_advanced.py::test_odd_sum": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.016967291994660627
+    },
+    "tests/test_advanced.py::test_cube_sum": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0017640430087340064
+    },
+    "tests/test_advanced.py::test_wrong_constant_in_induction": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0006687450004392304
+    },
+    "tests/test_advanced.py::test_polynomial_matches_first_four_only": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0023642370069865137
+    },
+    "tests/test_advanced.py::test_nonpolynomial_outside_certificate": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00036826799623668194
+    },
+    "tests/test_advanced.py::test_cauchy_three_terms_with_equality": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0030035969975870103
+    },
+    "tests/test_advanced.py::test_wrong_square_identity": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0004796639987034723
+    },
+    "tests/test_advanced.py::test_negative_weight": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002509830010239966
+    },
+    "tests/test_advanced.py::test_inexact_certificate": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00031952500285115093
+    },
+    "tests/test_advanced.py::test_three_consecutive_product": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.00028775799728464335
+    },
+    "tests/test_advanced.py::test_no_square_sum_equals_three_mod_four": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0003992729980382137
+    },
+    "tests/test_advanced.py::test_residue_argument_cannot_divide_by_two": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00027247500111116096
+    },
+    "tests/test_advanced.py::test_contrapositive": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 8.741099736653268e-05
+    },
+    "tests/test_advanced.py::test_converse_not_equivalent": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 9.216699982061982e-05
+    },
+    "tests/test_advanced.py::test_line_arrangements": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 8.481700206175447e-05
+    },
+    "tests/test_advanced.py::test_cyclic_arrangements": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 8.294401050079614e-05
+    },
+    "tests/test_advanced.py::test_cyclic_count_independent_enumeration": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0001079099893104285
+    },
+    "tests/test_advanced.py::test_maximum_on_odd_circle": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 7.226799061754718e-05
+    },
+    "tests/test_advanced.py::test_empty_choice": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 7.102600648067892e-05
+    },
+    "tests/test_advanced.py::test_increasing_population": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.000135681992105674
+    },
+    "tests/test_advanced.py::test_half_life": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00013917600153945386
+    },
+    "tests/test_advanced.py::test_zero_interest": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 9.520200546830893e-05
+    },
+    "tests/test_advanced.py::test_calculate_end_of_period_by_recurrence": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.00011179500143043697
+    },
+    "tests/test_advanced.py::test_deposits_start_of_period": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 9.41299949772656e-05
+    },
+    "tests/test_advanced.py::test_negative_deposit": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00010385599307483062
+    },
+    "tests/test_advanced.py::test_weighted_concentration": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0001032330037560314
+    },
+    "tests/test_advanced.py::test_zero_mass": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 9.116599539993331e-05
+    },
+    "tests/test_advanced.py::test_percent_as_fraction": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00016375400446122512
+    },
+    "tests/test_algebra.py::test_set_difference": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0031491729969275184
+    },
+    "tests/test_algebra.py::test_contrapositive": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.022362595998856705
+    },
+    "tests/test_algebra.py::test_factor_polynomial": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0008526179954060353
+    },
+    "tests/test_algebra.py::test_roots_with_multiplicity": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0025082600041059777
+    },
+    "tests/test_algebra.py::test_no_real_roots": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0006843279988970608
+    },
+    "tests/test_algebra.py::test_dividing_by_x_misses_zero": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0007729899953119457
+    },
+    "tests/test_algebra.py::test_cancelled_denominator_needs_original_domain": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0009417499968549237
+    },
+    "tests/test_algebra.py::test_pole_on_both_sides": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00042918800318147987
+    },
+    "tests/test_algebra.py::test_squaring_can_add_roots": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0004531139929895289
+    },
+    "tests/test_algebra.py::test_symbolic_unknown": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00021700299839721993
+    },
+    "tests/test_algebra.py::test_avoid_false_completeness": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0006999220058787614
+    },
+    "tests/test_algebra.py::test_absolute_value": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.005671995997545309
+    },
+    "tests/test_algebra.py::test_rational_inequality": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.1504429179985891
+    },
+    "tests/test_algebra.py::test_linear_system": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0004677270044339821
+    },
+    "tests/test_algebra.py::test_quadratic_parameter": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0045905980077805
+    },
+    "tests/test_algebra.py::test_linear_degree_drop": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0036158369985059835
+    },
+    "tests/test_algebra.py::test_parameter_partition": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.023710510002274532
+    },
+    "tests/test_algebra.py::test_unsupported_parameter_domain": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002383739993092604
+    },
+    "tests/test_algebra.py::test_exponential_domain": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0013281759966048412
+    },
+    "tests/test_algebra.py::test_decreasing_exponential": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.028547394991619512
+    },
+    "tests/test_algebra.py::test_trig_complete_period": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.016387180003221147
+    },
+    "tests/test_algebra.py::test_arithmetic_sum_by_reversal": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0002059460020973347
+    },
+    "tests/test_algebra.py::test_geometric_progression[0-0-2]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00035366501106182113
+    },
+    "tests/test_algebra.py::test_geometric_progression[1-2-10]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00029393599834293127
+    },
+    "tests/test_algebra.py::test_geometric_progression[-2-32-22]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00032603399449726567
+    },
+    "tests/test_algebra.py::test_invalid_index": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00013527199189411476
+    },
+    "tests/test_algebra.py::test_inequality_square_certificate": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.003231064991268795
+    },
+    "tests/test_algebra.py::test_complex_modulus": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0023866000046837144
+    },
+    "tests/test_algebra.py::test_reject_text_and_rounded_values[1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002099330013152212
+    },
+    "tests/test_algebra.py::test_reject_text_and_rounded_values[1.0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00016457500896649435
+    },
+    "tests/test_algebra.py::test_reject_text_and_rounded_values[value2]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0005637690046569332
+    },
+    "tests/test_calculus.py::test_removable_hole": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.007069813000271097
+    },
+    "tests/test_calculus.py::test_one_sided_limit_not_enough": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0011160989961354062
+    },
+    "tests/test_calculus.py::test_slope": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0010402880070614628
+    },
+    "tests/test_calculus.py::test_increasing_intervals": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.011714660002326127
+    },
+    "tests/test_calculus.py::test_stationary_not_extremum": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.002051550996839069
+    },
+    "tests/test_calculus.py::test_constant_function": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00029289600206539035
+    },
+    "tests/test_calculus.py::test_boundary_value": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0016020830007619224
+    },
+    "tests/test_calculus.py::test_asymptotes": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.03470446999563137
+    },
+    "tests/test_calculus.py::test_intersection_parabola_line": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.003210064001905266
+    },
+    "tests/test_calculus.py::test_primitive": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00856970500171883
+    },
+    "tests/test_calculus.py::test_primitive_across_pole": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.003083866002270952
+    },
+    "tests/test_calculus.py::test_missing_chain_factor": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0028926019949722104
+    },
+    "tests/test_calculus.py::test_quadrature_is_cross_check_only": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.032850933996087406
+    },
+    "tests/test_calculus.py::test_area_split_at_zero": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0027900480054086074
+    },
+    "tests/test_calculus.py::test_area_tangency": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0023425540057360195
+    },
+    "tests/test_calculus.py::test_identical_curves": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00026257998979417607
+    },
+    "tests/test_calculus.py::test_volume_revolution_of_triangle_is_cone": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0034246620125486515
+    },
+    "tests/test_calculus.py::test_box_optimization": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0034057360026054084
+    },
+    "tests/test_calculus.py::test_non_polynomial_area": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00014294199354480952
+    },
+    "tests/test_calculus.py::test_reversed_bounds": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00018029899365501478
+    },
+    "tests/test_curriculum.py::test_exam_formats[2024-2006-counts0]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0005677449953509495
+    },
+    "tests/test_curriculum.py::test_exam_formats[2025-2018-counts1]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0002659759920788929
+    },
+    "tests/test_curriculum.py::test_exam_formats[2026-2018-counts2]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0002528870027163066
+    },
+    "tests/test_curriculum.py::test_no_year_fallback[2025-2006]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00020329300605226308
+    },
+    "tests/test_curriculum.py::test_no_year_fallback[2025-]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00023794399749021977
+    },
+    "tests/test_curriculum.py::test_no_year_fallback[2027-2018]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00019064499792875722
+    },
+    "tests/test_curriculum.py::test_source_traceability": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0001867869941634126
+    },
+    "tests/test_curriculum.py::test_old_book": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0006103080013417639
+    },
+    "tests/test_curriculum.py::test_preference_is_not_a_verified_scope": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00018620699847815558
+    },
+    "tests/test_curriculum.py::test_bad_context[2018-2023-2025-8]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00020606699399650097
+    },
+    "tests/test_curriculum.py::test_bad_context[2018-2011-2012-11]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0005314320005709305
+    },
+    "tests/test_curriculum.py::test_bad_context[2018-2023-2024-13]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00018741900566965342
+    },
+    "tests/test_curriculum.py::test_bad_context[2018-2026-10]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00018262199591845274
+    },
+    "tests/test_curriculum.py::test_bad_context[2040-2040-2041-6]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002541490030125715
+    },
+    "tests/test_curriculum.py::test_document_status[101/2026/TT-BGD\\u0110T-2027-01-14-future]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00024009698972804472
+    },
+    "tests/test_curriculum.py::test_document_status[101/2026/TT-BGD\\u0110T-2027-01-15-date_reached]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00035359700268600136
+    },
+    "tests/test_curriculum.py::test_document_status[proposal-2026-11-2030-01-01-draft]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00020485500863287598
+    },
+    "tests/test_curriculum.py::test_document_status[89/2026/TT-BGD\\u0110T-2030-01-01-unknown]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00022178900690050796
+    },
+    "tests/test_curriculum.py::test_change_report_keeps_original": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00012244199751876295
+    },
+    "tests/test_documents.py::test_pdf_select_second_page_and_close": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.31260421000479255
+    },
+    "tests/test_documents.py::test_reject_truncated_exam": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.014068107004277408
+    },
+    "tests/test_documents.py::test_reject_bad_page_number": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.014131880998320412
+    },
+    "tests/test_documents.py::test_phone_photo_orientation": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.009975804001442157
+    },
+    "tests/test_documents.py::test_transparent_photo_readable": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.004508573998464271
+    },
+    "tests/test_documents.py::test_soft_focus_warning": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.042311058001359925
+    },
+    "tests/test_exam.py::test_mcq_domain_rejects_cancelled_root": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00016777899872977287
+    },
+    "tests/test_exam.py::test_mcq_negative_wording": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0001775539931259118
+    },
+    "tests/test_exam.py::test_true_false_each_statement": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0001071900042006746
+    },
+    "tests/test_exam.py::test_short_distance_answer": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00042127700726268813
+    },
+    "tests/test_exam.py::test_exact_short_without_rounding": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00010028800170402974
+    },
+    "tests/test_exam.py::test_round_negative_midpoint": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 8.633799734525383e-05
+    },
+    "tests/test_exam.py::test_round_once_below_midpoint": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 9.531200339552015e-05
+    },
+    "tests/test_exam.py::test_question_numbers_restart_with_section": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0001191380069940351
+    },
+    "tests/test_exam.py::test_missing_coefficient[data0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0004584130074363202
+    },
+    "tests/test_exam.py::test_missing_coefficient[data1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001884700104710646
+    },
+    "tests/test_exam.py::test_missing_coefficient[data2]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00014341300266096368
+    },
+    "tests/test_exam.py::test_order_error[seen0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00013539300562115386
+    },
+    "tests/test_exam.py::test_order_error[seen1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00012011800572508946
+    },
+    "tests/test_exam.py::test_order_error[seen2]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00014373400335898623
+    },
+    "tests/test_exam.py::test_order_error[seen3]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00012834000517614186
+    },
+    "tests/test_exam.py::test_order_error[seen4]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001479499987908639
+    },
+    "tests/test_exam.py::test_mcq_no_confident_unique_choice[choices0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001335989945800975
+    },
+    "tests/test_exam.py::test_mcq_no_confident_unique_choice[choices1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00020062799740117043
+    },
+    "tests/test_exam.py::test_mcq_no_confident_unique_choice[choices2]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00011677300790324807
+    },
+    "tests/test_exam.py::test_mcq_no_confident_unique_choice[choices3]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001222609935211949
+    },
+    "tests/test_exam.py::test_omitted_false_statement_does_not_default_to_false": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 8.921199332689866e-05
+    },
+    "tests/test_exam.py::test_reject_wrong_unit": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 8.58069906826131e-05
+    },
+    "tests/test_exam.py::test_student_answer_not_rounded_again": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00010553900938248262
+    },
+    "tests/test_exam.py::test_invalid_numeric_answer[]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00013313799718162045
+    },
+    "tests/test_exam.py::test_invalid_numeric_answer[nan]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00011688499944284558
+    },
+    "tests/test_exam.py::test_invalid_numeric_answer[3+4]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00011780600470956415
+    },
+    "tests/test_exam.py::test_invalid_numeric_answer[1.2,3]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00020901099924230948
+    },
+    "tests/test_exam.py::test_invalid_numeric_answer[3 km]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00011741399794118479
+    },
+    "tests/test_exam.py::test_invalid_numeric_answer[2e8]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00014174099487718195
+    },
+    "tests/test_exam.py::test_reject_implicit_binary_float": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00047720001020934433
+    },
+    "tests/test_geometry.py::test_triangle_with_radicals": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.002256355990539305
+    },
+    "tests/test_geometry.py::test_vertical_line": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0005384199976106174
+    },
+    "tests/test_geometry.py::test_circumcircle": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0011262450061622076
+    },
+    "tests/test_geometry.py::test_foot_on_extension": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0009762720001162961
+    },
+    "tests/test_geometry.py::test_reflection_in_oblique_line": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0003507610017550178
+    },
+    "tests/test_geometry.py::test_foot_on_oblique_plane": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0006744640049873851
+    },
+    "tests/test_geometry.py::test_plane_and_line_angle": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.006242622999707237
+    },
+    "tests/test_geometry.py::test_lines[parallel]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0022585689948755316
+    },
+    "tests/test_geometry.py::test_lines[skew]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0010625399954733439
+    },
+    "tests/test_geometry.py::test_lines[intersecting]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.001058454996382352
+    },
+    "tests/test_geometry.py::test_circumsphere_oblique": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0011510219919728115
+    },
+    "tests/test_geometry.py::test_point_on_conic[p0-ellipse-parameters0]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0008367550108232535
+    },
+    "tests/test_geometry.py::test_point_on_conic[p1-hyperbola-parameters1]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0006525899952976033
+    },
+    "tests/test_geometry.py::test_point_on_conic[p2-parabola-parameters2]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0007013930080574937
+    },
+    "tests/test_geometry.py::test_sine_rule_using_circumcenter": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0018948380020447075
+    },
+    "tests/test_geometry.py::test_cosine_rule_with_obtuse_angle": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.010879973000555765
+    },
+    "tests/test_geometry.py::test_plane_is_perpendicular_and_contains_three_points": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0012577699963003397
+    },
+    "tests/test_geometry.py::test_triangle_against_vector_cross_product": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0010784249971038662
+    },
+    "tests/test_geometry.py::test_tetrahedron_by_two_methods": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0024794170021777973
+    },
+    "tests/test_geometry.py::test_reflection_preserves_distance_and_midpoint": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0009187969990307465
+    },
+    "tests/test_geometry.py::test_invalid_geometry[collinear]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0004942150044371374
+    },
+    "tests/test_geometry.py::test_invalid_geometry[coplanar]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0006394799929694273
+    },
+    "tests/test_geometry.py::test_invalid_geometry[duplicate]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00038290999509627
+    },
+    "tests/test_geometry.py::test_invalid_geometry[incomplete]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00016357300046365708
+    },
+    "tests/test_geometry.py::test_invalid_geometry[undefined-line]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0004868339965469204
+    },
+    "tests/test_geometry.py::test_invalid_geometry[no-direction]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0006323199995676987
+    },
+    "tests/test_geometry.py::test_invalid_geometry[zero-normal]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002953590083052404
+    },
+    "tests/test_geometry.py::test_invalid_geometry[zero-vector]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00027338699874235317
+    },
+    "tests/test_geometry.py::test_invalid_geometry[cross-2d]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002310430063516833
+    },
+    "tests/test_geometry.py::test_invalid_geometry[mixed-dim]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00033835200883913785
+    },
+    "tests/test_geometry.py::test_invalid_geometry[infinite]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002046839945251122
+    },
+    "tests/test_geometry.py::test_invalid_geometry[text]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001831620029406622
+    },
+    "tests/test_geometry.py::test_invalid_geometry[unknown]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002109540073433891
+    },
+    "tests/test_geometry.py::test_invalid_geometry[axes-reversed]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00020064900309080258
+    },
+    "tests/test_geometry.py::test_invalid_geometry[degenerate-parabola]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001750109950080514
+    },
+    "tests/test_geometry.py::test_render_geometry": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.17374086599738803
+    },
+    "tests/test_guide.py::test_route_by_grade": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0001912360021378845
+    },
+    "tests/test_guide.py::test_exam_mode[short]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00037290400359779596
+    },
+    "tests/test_guide.py::test_exam_mode[mcq]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00028313200164120644
+    },
+    "tests/test_guide.py::test_exam_mode[tf]": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00015493099635932595
+    },
+    "tests/test_guide.py::test_missing_info": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002150089931092225
+    },
+    "tests/test_guide.py::test_practice_equation[1]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.005115155996463727
+    },
+    "tests/test_guide.py::test_practice_equation[2]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.006286019000981469
+    },
+    "tests/test_guide.py::test_practice_equation[3]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0014298559981398284
+    },
+    "tests/test_guide.py::test_practice_draws[1]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00032326999644283205
+    },
+    "tests/test_guide.py::test_practice_draws[2]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00029379599436651915
+    },
+    "tests/test_guide.py::test_practice_draws[3]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00025969599664676934
+    },
+    "tests/test_guide.py::test_garden": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.005811091999930795
+    },
+    "tests/test_guide.py::test_linear": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0006983280036365613
+    },
+    "tests/test_guide.py::test_singular_does_not_confirm_uniqueness": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00023104299907572567
+    },
+    "tests/test_guide.py::test_precision": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.009792832992388867
+    },
+    "tests/test_guide.py::test_cancellation": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0010042529902420938
+    },
+    "tests/test_guide.py::test_distinguish_hole_and_pole": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.23901121100061573
+    },
+    "tests/test_guide.py::test_real_system_does_not_drop_imaginary_parts[0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0005456409926409833
+    },
+    "tests/test_guide.py::test_real_system_does_not_drop_imaginary_parts[1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002594159959699027
+    },
+    "tests/test_guide.py::test_real_system_does_not_drop_imaginary_parts[2]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00019882500055246055
+    },
+    "tests/test_guide.py::test_low_precision_input": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0007672899955650792
+    },
+    "tests/test_guide.py::test_real_primitive_has_no_imaginary_constant": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0011983919903286733
+    },
+    "tests/test_guide.py::test_quadratic_training[1-100, khi x = 10]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.004578148997097742
+    },
+    "tests/test_guide.py::test_quadratic_training[2-400 m\\xb2, khi x = 20 m]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.004502435003814753
+    },
+    "tests/test_lesson.py::test_01_radical": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.02360242899885634
+    },
+    "tests/test_lesson.py::test_02_parameter": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.004691135996836238
+    },
+    "tests/test_lesson.py::test_03_box": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.010175842995522544
+    },
+    "tests/test_lesson.py::test_04_distance": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.000980227006948553
+    },
+    "tests/test_lesson.py::test_05_bayes": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00020366199896670878
+    },
+    "tests/test_lesson.py::test_06_grouped": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00033264300145674497
+    },
+    "tests/test_lesson.py::test_07_crossing": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.013879361002182122
+    },
+    "tests/test_lesson.py::test_08_circle": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00019891499687219039
+    },
+    "tests/test_lesson.py::test_09_inequality": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.009988805009925272
+    },
+    "tests/test_lesson.py::test_10_growth": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00029555899527622387
+    },
+    "tests/test_operations.py::test_codex_skill": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0009838529949774966
+    },
+    "tests/test_operations.py::test_comparison": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00015128500672290102
+    },
+    "tests/test_operations.py::test_source_status": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00045471699559129775
+    },
+    "tests/test_operations.py::test_ignore_navigation_but_detect_changes": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00027479899290483445
+    },
+    "tests/test_operations.py::test_untrusted_domain": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.00018737699429038912
+    },
+    "tests/test_operations.py::test_pypi_results": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.0002448640007060021
+    },
+    "tests/test_operations.py::test_restore_in_new_directory": {
+      "group": "system",
+      "status": "passed",
+      "seconds": 0.458312800998101
+    },
+    "tests/test_probability.py::test_conditional_table": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00030422199779422954
+    },
+    "tests/test_probability.py::test_total_probability_and_bayes": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00022321100550470874
+    },
+    "tests/test_probability.py::test_bayes_base_rate_by_counting": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.00021325799025362357
+    },
+    "tests/test_probability.py::test_independence_vs_disjoint_events": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.00019061399507336318
+    },
+    "tests/test_probability.py::test_condition_on_null_event_is_undefined": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00026985099975718185
+    },
+    "tests/test_probability.py::test_invalid_probability_trees[p0-likelihood0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00025742299476405606
+    },
+    "tests/test_probability.py::test_invalid_probability_trees[p1-likelihood1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00018728799477685243
+    },
+    "tests/test_probability.py::test_invalid_probability_trees[p2-likelihood2]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00033611999242566526
+    },
+    "tests/test_probability.py::test_invalid_probability_trees[p3-likelihood3]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00017221600137418136
+    },
+    "tests/test_probability.py::test_invalid_probability_trees[p4-likelihood4]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00016464498912682757
+    },
+    "tests/test_probability.py::test_inconsistent_joint[values0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00015025400352897123
+    },
+    "tests/test_probability.py::test_inconsistent_joint[values1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001377239968860522
+    },
+    "tests/test_probability.py::test_sample[draw0-expected0]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00016146899724844843
+    },
+    "tests/test_probability.py::test_sample[draw1-expected1]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00015944700135150924
+    },
+    "tests/test_probability.py::test_sample[draw2-0]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0001597680020495318
+    },
+    "tests/test_probability.py::test_sample[draw3-1]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00017066399595933035
+    },
+    "tests/test_probability.py::test_sample[draw4-1]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00015038299898151308
+    },
+    "tests/test_probability.py::test_sample[draw5-0]": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00016258200776064768
+    },
+    "tests/test_probability.py::test_paths_independent_of_order": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.35338615700311493
+    },
+    "tests/test_probability.py::test_monte_carlo_is_estimate": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0014977559985709377
+    },
+    "tests/test_probability.py::test_expectation_of_indicator_sum": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00018978200387209654
+    },
+    "tests/test_probability.py::test_newton_by_subset_products": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.0001004390069283545
+    },
+    "tests/test_probability.py::test_arrangements_of_four_from_six": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.00018950201047118753
+    },
+    "tests/test_probability.py::test_sampling_too_many": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001156209982582368
+    },
+    "tests/test_probability.py::test_enumeration_cap": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00018763900152407587
+    },
+    "tests/test_stats.py::test_school_quartiles_exclude_odd_middle": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0002059660037048161
+    },
+    "tests/test_stats.py::test_even_sample": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0002497000023140572
+    },
+    "tests/test_stats.py::test_single_value": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0001244060040335171
+    },
+    "tests/test_stats.py::test_school_divisor_and_translation": {
+      "group": "reasoning",
+      "status": "passed",
+      "seconds": 0.00029633099620696157
+    },
+    "tests/test_stats.py::test_grouped_estimates": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.0003115639992756769
+    },
+    "tests/test_stats.py::test_grouped_quartile_boundary": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00014880199887556955
+    },
+    "tests/test_stats.py::test_grouped_zero_inside": {
+      "group": "answer",
+      "status": "passed",
+      "seconds": 0.00012597800377989188
+    },
+    "tests/test_stats.py::test_unequal_widths_do_not_guess_mode": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00017055399803211913
+    },
+    "tests/test_stats.py::test_missing_or_invalid_classes[edges0-counts0]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0002585449838079512
+    },
+    "tests/test_stats.py::test_missing_or_invalid_classes[edges1-counts1]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00019301698921481147
+    },
+    "tests/test_stats.py::test_missing_or_invalid_classes[edges2-counts2]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001612089981790632
+    },
+    "tests/test_stats.py::test_missing_or_invalid_classes[edges3-counts3]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00019433899433352053
+    },
+    "tests/test_stats.py::test_missing_or_invalid_classes[edges4-counts4]": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.0001706730035948567
+    },
+    "tests/test_stats.py::test_empty_sample": {
+      "group": "detection",
+      "status": "passed",
+      "seconds": 0.00012722901010420173
+    }
+  }
+}

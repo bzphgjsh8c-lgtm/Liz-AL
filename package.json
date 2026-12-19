@@ -42,6 +42,10 @@
     "studio:setup": "bash studio/setup.sh",
     "studio:film": "bash studio/run.sh film",
     "studio:test": "bash studio/run.sh full",
-    "studio:verify": "bash studio/python.sh studio/verify_film.py"
+    "studio:verify": "bash studio/python.sh studio/verify_film.py",
+    "math:setup": "bash mathkit/run.sh setup",
+    "math": "bash mathkit/run.sh -m lizmath",
+    "math:test": "bash mathkit/run.sh bench.py",
+    "math:check": "python3 scripts/updates.py check math-verification"
   }
 }

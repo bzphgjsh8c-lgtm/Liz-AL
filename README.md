@@ -2,6 +2,12 @@
 
 Bộ công cụ dựng video, làm đồ họa 3D, mô phỏng toán học và tạo bài trình chiếu. Các ví dụ chạy trên máy cục bộ, không cần khóa API hay dịch vụ trả phí.
 
+## Toán học · Math Verification
+
+[Hướng dẫn dùng](mathkit/README.md) · [Mười bài tự luyện](mathkit/LESSON.md) · [Kết quả kiểm thử](mathkit/REPORT.md) · [Skill cho Codex](.agents/skills/math-verification/SKILL.md)
+
+Giải và kiểm chứng toán lớp 6–12 bằng Python cục bộ. Có hướng dẫn Olympic, hồ sơ chương trình và cấu trúc thi theo năm. Cài riêng bằng `npm run math:setup`, chạy `npm run math:test`. Xem [đường tròn ngoại tiếp](out/math/circumcircle.png) và [đồ thị có điểm loại](out/math/function.png).
+
 ## Studio · Chuyến tàu cuối
 
 [Phim mẫu 10 giây](out/studio/last-train.mp4) · [Phân cảnh Việt–Hàn PDF](out/studio/print/shots.pdf) · [Word](out/studio/print/shots.docx) · [Hướng dẫn Studio](studio/README.md) · [Kết quả thử 26 công cụ bổ sung](REPORT.md#studio)

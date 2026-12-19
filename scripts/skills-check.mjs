@@ -39,3 +39,15 @@ for (const id of studioSkills) {
   assert.equal((content.match(/^```/gm) || []).length % 2, 0, id);
 }
 console.log(studioSkills.length, 'local creative skills: metadata and Markdown OK');
+
+const mathPath = join('.agents', 'skills', 'math-verification');
+const math = readFileSync(join(mathPath, 'SKILL.md'), 'utf8').replaceAll('\r\n', '\n');
+assert.match(math, /^---\nname: math-verification\ndescription: .+\n---\n/);
+const guides = new Set([...math.matchAll(/\((references\/[a-z-]+\.md)\)/g)].map((m) => m[1]));
+assert.ok(guides.size >= 9);
+for (const ref of guides) {
+  const guide = readFileSync(join(mathPath, ref), 'utf8');
+  assert.match(guide, /^# .+/m, ref);
+  assert.equal((guide.match(/^\x60{3}/gm) || []).length % 2, 0, ref);
+}
+console.log('math-verification: metadata and', guides.size, 'guides OK');

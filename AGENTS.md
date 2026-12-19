@@ -29,3 +29,9 @@ Khi làm phim, chọn hướng dẫn trong `.agents/skills/` theo việc cần l
 - Khi dựng và hoàn thiện, dùng `motion-design`, `color-grading`, `sound-design` và `quality-control`.
 - Điều chỉnh cách kể chuyện theo thể loại Won chọn, từ tình cảm, hài lãng mạn, chính kịch, thanh xuân và chữa lành đến trinh thám, hành động, kỳ ảo, cổ trang hay MV. Không áp một bảng màu hoặc nhịp dựng cho mọi phim.
 - Đọc `studio/README.md` khi dùng các công cụ bổ sung. Tận dụng môi trường đã cài, ưu tiên CPU, chỉ cài nhóm cần thiết. Hỏi Won trước khi tải mô hình AI lớn. Phân biệt rõ bài thử kỹ thuật với đánh giá chất lượng mô hình có trọng số.
+
+## Toán học
+
+- Khi giải, dạy, luyện thi hoặc kiểm tra toán, dùng [.agents/skills/math-verification/SKILL.md](.agents/skills/math-verification/SKILL.md). Mở riêng chuyên đề cần thiết. Chọn cách phù hợp với lớp, năm, chương trình và bộ sách. Ưu tiên Kết nối tri thức khi phù hợp.
+- Kiểm tra miền gốc, trường hợp biên, đơn vị và đáp án. Tách chứng minh, kiểm tra số và mô phỏng. Báo rõ dữ kiện thiếu hoặc chưa xác minh. Không lưu thông tin nhận dạng học sinh.
+- Dùng môi trường riêng trong mathkit. Chạy kiểm thử sau thay đổi. Lịch cập nhật chỉ báo cáo, không được triển khai thư viện, skill hoặc chương trình mới khi Won chưa duyệt. Sao lưu trước khi áp dụng và giữ hồ sơ các năm cũ.

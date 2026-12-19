@@ -1,0 +1,8 @@
+{
+  "math-verification": {
+    "project": "mathkit",
+    "repo": "https://github.com/bzphgjsh8c-lgtm/Liz-AL.git",
+    "sources": "curriculum/sources.json",
+    "skill": ".agents/skills/math-verification"
+  }
+}
