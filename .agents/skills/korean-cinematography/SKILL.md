@@ -27,3 +27,13 @@ Các tiêu cự dưới đây giả định cảm biến ngang 36 mm. Hiệu ch�
 - Đối chiếu độ sáng ở vùng da, cửa sổ và chi tiết quan trọng bằng waveform hoặc histogram. Kiểm tra màu dưới nguồn sáng pha trộn. Giữ một ảnh tham chiếu trước khi chỉnh màu.
 - Với máy ảo, thử khung đầu, giữa, cuối và đoạn đi sát vật cản. Kiểm tra đường cong vận tốc, va chạm, nhảy nét và các vật bị cắt bởi mặt phẳng gần.
 - Xem bản thử ở đúng tốc độ phát, gồm cả chuyển động nhanh. Nếu giật, xem lại độ dịch chuyển mỗi khung và nhòe chuyển động. Nếu chưa quay hoặc render, ghi rõ đây là phương án dự kiến.
+
+## Ánh sáng sau mưa · Một nguồn sáng có lý do cho mỗi vùng
+
+Trong *Sau cơn mưa*, thử chọn cửa tiệm làm nguồn ấm, bầu trời chạng vạng làm nguồn lạnh. Vẽ mũi tên từ tiệm tới hai nhân vật trên sơ đồ mặt bằng. Khi đổi góc máy, giữ đèn ở cùng vị trí trong phố. Ánh sáng có thể đổi bên trong khung hình.
+
+1. **Tách từng nguồn.** Khóa phơi sáng và cân bằng trắng. Thử riêng ánh trời để thấy nếp áo trong bóng, rồi bật đèn tiệm. Trong Blender, tăng kích thước đèn Area để bóng mềm hơn ở cùng khoảng cách. Kiểm tra lại độ sáng sau khi đổi kích thước. Với cảnh thật, thử tấm tản sáng hoặc hắt từ tường sáng màu.
+2. **Dẫn mắt.** Đặt một dải sáng hẹp phía sau, lệch trục máy để giọt nước bắt sáng trên nền tối. Dịch dải sáng hoặc xoay ô từng chút cho tới khi vệt phản chiếu rời khỏi mắt nhân vật. Nếu mặt bị phẳng, thử một tấm đen bên tối để giảm ánh hắt.
+3. **Đọc mặt đường.** Hạ máy để thử vệt sáng kéo dài trên đường ướt. Quan sát vệt dịch theo máy và bị ngắt bởi chỗ nhám. Giảm độ chói của phản xạ nếu nó lấn át cử chỉ chính.
+
+**Thử nhanh.** So ba khung trước, dưới và sau khi đi qua đèn. Bật tắt từng nguồn ở khung giữa, xem bản xám thu nhỏ và chỉ ra chi tiết dẫn mắt. Nếu có ảnh tuyến tính, tỉ số độ chói 2∶1 trên hai mảng cùng chất liệu tương ứng một stop. Không lấy tỉ số trực tiếp từ mã màu của ảnh đã qua biến đổi hiển thị.

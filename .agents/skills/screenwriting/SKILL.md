@@ -33,3 +33,18 @@ description: Viết hoặc chỉnh kịch bản phim, K-drama, MV kể chuyện 
 - Đọc thử có bấm giờ, gồm cả động tác và khoảng chờ. Ghi rõ nếu thời lượng mới là ước tính.
 - Hỏi điều gì khiến đoạn kết xảy ra. Kiểm tra các manh mối đã xuất hiện trước khi nhân vật suy luận.
 - Bàn giao bản hoàn chỉnh theo độ dài Won yêu cầu. Khi chuyển sang phân cảnh, đánh số các bước ngoặt để đối chiếu giữa kịch bản, hình và âm thanh.
+
+## Chỉ đạo cảm xúc · Khi mưa đã tạnh
+
+Với mỗi nhân vật, ghi điều muốn giữ lại, điều ngại nói và hành động người kia có thể nhận ra. Đưa chỉ dẫn diễn được bằng động từ. Cho diễn viên hoặc người dựng hoạt hình một tín hiệu cụ thể để bắt đầu phản ứng.
+
+Trong phương án *Sau cơn mưa* dài 20 giây, hai người bạn đã đủ thân để nói thân mật. Cả hai đều có thể khép ô và tách đường. Câu chuyện nằm ở việc họ trì hoãn khoảnh khắc ấy.
+
+| Mốc dự kiến | Hành động để thử | Điều cần đọc được |
+| --- | --- | --- |
+| 4–8 giây | Khi vai chạm nhau, một người bước chậm nửa nhịp để cả hai đi ngang hàng. | Họ bắt đầu chú ý tới nhịp của nhau. |
+| 8–12 giây | Giữ cận mép ô sau khi giọt cuối rơi. Để tiếng mưa thưa đi. | Khán giả có cơ hội nhận ra lý do che ô vừa biến mất. |
+| 12–16 giây | Cô nhìn từ mép ô sang bạn rồi nói “비 그쳤어.” (Mưa tạnh rồi.) Người kia đợi cô nhìn mình rồi đáp “알아.” (Tớ biết.) | Câu đầu ngầm hỏi có nên khép ô. Câu sau dành quyết định cho hành động. |
+| 16–20 giây | Họ tiếp tục đi chung dưới chiếc ô đang mở. Giữ khung đủ lâu để thấy cả hai chủ động ở lại. | Khán giả tự hiểu lựa chọn của hai người. |
+
+Thử hai cách dựng ở 24 fps, cho phản ứng bắt đầu sau 6 khung hoặc sau 18 khung kể từ khi câu đầu kết thúc. Chỉ thay khoảng chờ. Xem một lần tắt nhạc và một lần ẩn phụ đề. Nếu khó nhận ra sự lựa chọn, thử giữ lâu hơn ở cử chỉ trước khi viết thêm thoại. Với hình bóng ở xa, ưu tiên thay đổi bước chân và khoảng cách vai thay cho diễn mắt mà khán giả không thể thấy.

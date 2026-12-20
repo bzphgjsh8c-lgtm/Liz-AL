@@ -9,6 +9,7 @@ Giữ các bài thử cạnh mã gốc để đường dẫn tài nguyên và m�
 | [Web](../studio/web/scenes.test.mjs) | npm --prefix studio/web run unit |
 | [Cấu hình và skill](../scripts/skills-check.mjs) | npm run check |
 | [Phim gốc](../scripts/verify.mjs) | npm run verify |
+| [Sau cơn mưa](../studio/rain/verify.py) | npm run rain:verify |
 | [Phim Studio](../studio/verify_film.py) | npm run studio:verify |
 | [Vision](../vision/verify.py) | bash vision/python.sh vision/verify.py |
 | [Danh mục](../tools/inventory.py) | python3 tools/inventory.py --check |

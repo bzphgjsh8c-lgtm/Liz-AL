@@ -23,3 +23,15 @@ ffmpeg -v error -ss 1 -i out/Liz-AL.mp4 -vf 'signalstats,metadata=mode=print:fil
 Đầu ra Remotion mặc định dùng BT.709. Với YUV 8 bit dải TV, mức Y danh định là 16–235. Khi YMIN hoặc YMAX vượt khoảng này, kiểm tra vùng bị ảnh hưởng qua nhiều khung và xem có mất chi tiết hay không. Tránh ép toàn bộ cảnh theo một điểm sáng lẻ. Gắn nhãn màu cho tệp không tự chuyển đổi giá trị pixel.
 
 Khi bàn giao, ghi lại khung tham chiếu, thứ tự biến đổi, thông số đã chỉnh và giả định còn lại để tái tạo màu cho cảnh kế tiếp.
+
+## So màu giữa toàn cảnh và cận cảnh
+
+- **Ghép màu trước khi tạo sắc thái.** Chọn một vật xuất hiện ở cả hai góc máy trong cùng điều kiện sáng. Với *Sau cơn mưa*, có thể dùng mảng áo dưới ô. Tránh giọt nước và biển hiệu đang phản chiếu. Điều chỉnh độ sáng trước, sau đó cân lệch màu. Giữ thay đổi có chủ đích khi nhân vật rời vùng đèn tiệm.
+- **Thử một biến mỗi lần.** Giữ bản A đã cân. Ở bản B, thử giảm bão hòa vùng tối để ánh ấm còn lại trên mặt nổi lên. Dùng vùng chọn có biên mềm, theo dõi qua chuyển động và kiểm tra viền tóc. So hai bản cùng thời điểm trên một màn hình ở cùng độ sáng.
+- **Đo vùng tương ứng.** Thay thông số cắt theo vị trí vật ở mỗi góc máy. Ví dụ sau lấy ô trung tâm rộng và cao bằng một phần tư khung hình từ video mẫu.
+
+```bash
+ffmpeg -v error -ss 1 -i out/Liz-AL.mp4 -vf 'crop=iw/4:ih/4:iw*3/8:ih*3/8,signalstats,metadata=mode=print:file=-' -frames:v 1 -an -f null -
+```
+
+Trong [signalstats của FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#signalstats), YLOW và YHIGH là phân vị 10% và 90% của luma. So cả hai cùng YAVG qua vài khung có cùng dải tín hiệu và độ sâu bit. Nếu chỉ YMAX nhảy, kiểm tra xem ánh lóe có đi qua vật hay không. Khi cả vùng cùng nhảy, kiểm tra phơi sáng, lớp chỉnh màu và điểm cắt. Dùng RGB parade để xem lệch kênh và kiểm tra bản xuất ở tốc độ thật trước khi quyết định.

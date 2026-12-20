@@ -12,6 +12,14 @@ Bộ công cụ dựng video, làm đồ họa 3D, mô phỏng toán học và t
 
 Giải và kiểm chứng toán lớp 6–12 bằng Python cục bộ. Có hướng dẫn Olympic, hồ sơ chương trình và cấu trúc thi theo năm. Cài riêng bằng `npm run math:setup`, chạy `npm run math:test`. Xem [đường tròn ngoại tiếp](out/math/circumcircle.png) và [đồ thị có điểm loại](out/math/function.png).
 
+## Phim ngắn · Sau cơn mưa
+
+[Phim hoạt hình 20 giây](out/rain/sau-con-mua.mp4) · [Năm cảnh và cách dựng lại](studio/rain/README.md)
+
+[![Sau cơn mưa · 비가 그친 뒤](out/rain/poster.jpg)](out/rain/sau-con-mua.mp4)
+
+Hai người bạn đi dưới một chiếc ô trong suốt. Khi giọt nước cuối cùng rơi xuống, cô ngẩng đầu nói “Mưa tạnh rồi mà.” Chạy `npm run rain` để dựng bản Full HD 24 fps có phụ đề Hàn–Việt, nhạc piano và tiếng phố.
+
 ## Studio · Chuyến tàu cuối
 
 [Phim mẫu 10 giây](out/studio/last-train.mp4) · [Phân cảnh Việt–Hàn PDF](out/studio/print/shots.pdf) · [Word](out/studio/print/shots.docx) · [Hướng dẫn Studio](studio/README.md) · [Kết quả thử 26 công cụ bổ sung](REPORT.md#studio)

@@ -30,3 +30,10 @@ Với **thriller**, giữ nguyên góc A nhưng giấu người cầm ô ngoài 
 - Xem đoạn phim tắt tiếng ở kích thước điện thoại. Có thể chỉ ra ai hành động, ai đáp lại và quan hệ thay đổi thế nào không?
 - Xem hai khung sát mỗi điểm cắt. Kiểm tra bàn tay, hướng nhìn, phía đặt vật, mực nước hoặc trạng thái ánh sáng. Nếu đổi phía máy, thiết lập lại không gian trước.
 - Đối chiếu khung đầu, cuối và tổng thời lượng. Ghi riêng phần đã kiểm trên storyboard và phần đã xem từ video render.
+
+## Ghép lớp để kể chuyện · Giọt nước trên ô
+
+1. **Chốt điểm bám.** Với cảnh cận trong *Sau cơn mưa*, đánh dấu vị trí giọt nước trên mép ô và một điểm thứ hai trên cùng nan để kiểm tra hướng. Theo chuyển động của ô đến lúc giọt tách ra. Sau đó cho giọt rơi theo trọng lực trong không gian cảnh và chiếu lại qua máy. Kiểm tra vận tốc ngay lúc tách để tránh giọt đột ngột đứng yên.
+2. **Phân lớp theo độ sâu.** Bắt đầu từ cảnh phố, phản xạ mặt đường, nhân vật, các phần trước và sau của tán ô rồi tới giọt nước. Tạo mặt nạ che đúng thứ tự khi nan ô đi ngang giọt. Lấy phần nền nhìn qua nước để tạo khúc xạ, thêm phản sáng theo nguồn đèn và thay đổi độ nét cùng mặt phẳng lấy nét.
+3. **Giữ viền trong.** Đưa các lớp về cùng không gian màu tuyến tính. Với nền đục và RGB tiền cảnh đã nhân alpha, phép [Source Over của W3C](https://www.w3.org/TR/compositing-1/#porterduffcompositingoperators_srcover) cho `C = C_trước + (1 − alpha) × C_nền`. Nếu RGB chưa nhân, nhân với alpha đúng một lần trước khi lọc hoặc thu phóng. Ví dụ kênh sáng 0,8 với alpha 0,25 trên nền 0,2 cho 0,35. Nhân alpha hai lần chỉ còn 0,20 ở ví dụ này và làm mất viền sáng.
+4. **Duyệt chuyển động.** Xem riêng mặt nạ, ghép thử trên nền đen rồi trắng, phóng to viền ở khung trước và sau lúc tách. Kiểm tra bóng mờ, nhiễu và độ nhòe chuyển động ở tốc độ thật. Tắt lớp hiệu ứng để xem ánh mắt hoặc nhịp ngập ngừng còn là trọng tâm của cảnh không.

@@ -19,6 +19,7 @@
 - [Kiểm chứng Math Verification 1.0.0](../mathkit/REPORT.md)
 - [Báo cáo kiểm thử Liz-AL](../REPORT.md)
 - [Liz-AL Studio · Chuyến tàu cuối](../studio/README.md)
+- [Sau cơn mưa · 비가 그친 뒤](../studio/rain/README.md)
 - [Xuất ảnh bằng Krita](../studio/krita/README.md)
 - [Seoul qua ô cửa](../studio/web/README.md)
 - [Dùng Liz-AL trong ChatGPT](../docs/CHATGPT.md)

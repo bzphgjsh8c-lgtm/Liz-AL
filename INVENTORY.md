@@ -1,6 +1,6 @@
 # Kiểm kê Liz-AL
 
-13 skill · 45 công cụ · 601 gói (183 Python, 418 npm) · 34 tài liệu (21 nội bộ, 13 Remotion)
+13 skill · 45 công cụ · 601 gói (183 Python, 418 npm) · 35 tài liệu (22 nội bộ, 13 Remotion)
 
 [Danh sách skill](skills/README.md) · [Tài liệu](docs/README.md) · [Mã nguồn và cách chạy](tools/README.md) · [Kiểm thử](tests/README.md)
 

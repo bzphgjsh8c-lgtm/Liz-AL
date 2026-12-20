@@ -39,6 +39,8 @@
     "vision:assets": "LIZ_BLENDER_DIR=vision npm run blender && bash vision/python.sh vision/analyze.py",
     "vision:verify": "bash vision/python.sh vision/verify.py",
     "vision": "npm run vision:assets && remotion render src/Vision.jsx Vision out/vision/vision.mp4 --public-dir=out/vision/assets --concurrency=1 && npm run vision:verify",
+    "rain": "bash studio/python.sh studio/rain/score.py && node studio/rain/render.mjs && npm run rain:verify",
+    "rain:verify": "python3 studio/rain/verify.py",
     "studio:setup": "bash studio/setup.sh",
     "studio:film": "bash studio/run.sh film",
     "studio:test": "bash studio/run.sh full",
